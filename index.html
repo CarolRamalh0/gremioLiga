@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grêmio Estudantil</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="pag.css" />
+  <script src="pag.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">L.I.G.A</div>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#membros">Membros</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#sugestoes">Sugestões</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" onclick="toggleMenu()">×</button>
+    <a href="#sobre" onclick="toggleMenu()">Sobre</a>
+    <a href="#membros" onclick="toggleMenu()">Membros</a>
+    <a href="#projetos" onclick="toggleMenu()">Projetos</a>
+    <a href="#sugestoes" onclick="toggleMenu()">Sugestões</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="logoGremio">
+      <img src="img/simboloGremio.png" class="logo" alt>
+    </div>
+    <div class="hero-badge">✦ Gestão 2026–2027</div>
+    <h1 class="hero-title">Portal do <span>Grêmio</span><br>Estudantil</h1>
+    <p class="hero-sub">Projetos, representantes e a voz dos estudantes da escola. O Grêmio existe para representar,
+      criar e transformar.</p>
+    <div class="hero-buttons">
+      <a href="#membros" class="btn btn-primary">Conheça os membros</a>
+      <a href="#sugestoes" class="btn btn-outline">Envie uma sugestão</a>
+    </div>
+    <div class="scroll-hint">
+      <span>Explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="grid-bg">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-tag">Quem somos</div>
+        <h2 class="section-title">Sobre o Grêmio<br>Estudantil</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="sobre-grid">
+        <div class="reveal">
+          <p class="section-desc">O Grêmio Estudantil é o órgão de representação dos estudantes na escola — um espaço
+            democrático onde ideias viram projetos e projetos viram transformação real.</p>
+          <div class="stats-row">
+            <div class="stat">
+              <div class="stat-number">19</div>
+              <div class="stat-label">Membros ativos</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">4</div>
+              <div class="stat-label">Projetos em andamento</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Voz estudantil</div>
+            </div>
+          </div>
+          <div class="sobre-cards" style="margin-top:40px">
+            <div class="sobre-card">
+              <div class="sobre-card-icon">
+                <img src="img/megafone.png" class="megafoneIcon">
+              </div>
+              <div>
+                <h4>Representação</h4>
+                <p>Levamos as demandas dos estudantes à direção, criando pontes de diálogo efetivas.</p>
+              </div>
+            </div>
+            <div class="sobre-card">
+              <div class="sobre-card-icon">
+                <img src="img/proj.png" class="projIcon">
+              </div>
+              <div>
+                <h4>Projetos</h4>
+                <p>Desenvolvemos iniciativas que melhoram o ambiente escolar e enriquecem a experiência acadêmica.</p>
+              </div>
+            </div>
+            <div class="sobre-card">
+              <div class="sobre-card-icon">
+                <img src="img/lampada.png" class="lampadaIcon">
+              </div>
+              <div>
+                <h4>Inovação</h4>
+                <p>Ouvimos sugestões e transformamos ideias dos estudantes em ações concretas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sobre-visual reveal">
+          <div class="sobre-ring">
+            <div class="sobre-icon">
+              <img src="img/estrelaGremio.png" class="estrelaImg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBROS -->
+  <section id="membros">
+    <div class="container">
+      <div class="membros-header reveal">
+        <div>
+          <div class="section-tag">Nossa equipe</div>
+          <h2 class="section-title">Os Membros do<br>Grêmio</h2>
+          <div class="divider"></div>
+        </div>
+        <p style="color:var(--gray);font-size:0.88rem;max-width:320px;line-height:1.7">19 estudantes eleitos
+          democraticamente, cada um com um papel essencial na gestão.</p>
+      </div>
+      <div class="membros-grid">
+        <!-- Membros gerados dinamicamente -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos" class="grid-bg">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-tag">Iniciativas</div>
+        <h2 class="section-title">Nossos Projetos</h2>
+        <div class="divider"></div>
+        <p class="section-desc">Cada projeto nasce de uma necessidade real dos estudantes. Veja o que estamos
+          construindo juntos.</p>
+      </div>
+      <div class="projetos-grid">
+        <div class="projeto-card reveal">
+          <span class="projeto-icon">
+            <img src="img/GC.svg" class="GCicon">
+          </span>
+          <div class="projeto-nome">JG no Caldeira</div>
+          <p class="projeto-desc">O Projeto Júlio Grau no Caldeira é uma iniciativa do Grêmio Estudantil que leva alunos
+            da escola para conhecer o Instituto Caldeira, um grande hub de inovação de Porto Alegre. A ideia é aproximar
+            os estudantes de novas oportunidades, mostrar diferentes caminhos de estudo e carreira e ajudar a ampliar a
+            visão de futuro dos jovens, incentivando que eles acreditem mais nos próprios sonhos e no seu potencial.</p>
+          <div class="projeto-impacto">Conecta alunos da escola ao Instituto Caldeira e ao mundo da inovação.</div>
+        </div>
+        <div class="projeto-card reveal">
+          <span class="projeto-icon">
+            <img src="img/book-alt.png" class="muralIcon">
+          </span>
+            <div class="projeto-nome">Mural das Oportunidades</div>
+            <p class="projeto-desc">O Projeto Mural das Oportunidades é uma iniciativa do Grêmio Estudantil que cria um
+              espaço na escola para divulgar cursos, vagas de emprego, programas, eventos e outras oportunidades para os
+              alunos. O mural fica em um local de grande circulação e é atualizado pelo Grêmio para manter as
+              informações sempre relevantes. A ideia é facilitar o acesso dos estudantes a oportunidades que possam
+              ajudar no aprendizado, no desenvolvimento pessoal e na construção de caminhos para o futuro.</p>
+            <div class="projeto-impacto">Um espaço na escola que divulga oportunidades de estudo, trabalho e
+              desenvolvimento.</div>
+        </div>
+        <div class="projeto-card reveal">
+          <span class="projeto-icon">
+            <img src="img/chapeu-de-graduacao (1).png" class="chapeuIcon">
+          </span>
+          <div class="projeto-nome">Mentorias Estudantis</div>
+          <p class="projeto-desc">O Projeto de Mentorias Estudantis é uma iniciativa do Grêmio Estudantil que cria um
+            sistema de apoio entre os próprios alunos da escola. Estudantes com bom desempenho em matérias como
+            Matemática, Química e Português ajudam colegas que têm dificuldades, por meio de encontros de estudo e
+            tira-dúvidas. A ideia é melhorar o aprendizado, incentivar a colaboração entre os alunos e fortalecer o
+            protagonismo estudantil, criando um ambiente onde todos possam aprender juntos e se preparar melhor para
+            provas, vestibulares e o ENEM.</p>
+          <div class="projeto-impacto">Alunos ajudando alunos a aprender mais e superar dificuldades nas matérias.</div>
+        </div>
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- SUGESTÕES -->
+  <section id="sugestoes">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-tag">Participe</div>
+        <h2 class="section-title">Caixa de Sugestões</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="sugestoes-inner">
+        <div class="sugestoes-info reveal">
+          <h3>Sua voz importa.</h3>
+          <p>O Grêmio existe para representar os estudantes — e isso começa ouvindo você. Envie sua ideia, crítica ou
+            sugestão com ou sem identificação.</p>
+          <div class="info-item">
+            <div class="info-item-icon">
+              <img src="img/do-utilizador.png" class="anonimoIcon">
+            </div>
+            <div class="info-item-text">
+              <strong>Anonimato garantido</strong>
+              Marque a opção anônima e nenhum dado seu será vinculado à sugestão.
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-item-icon">
+              <img src="img/aviao-de-papel.png" class="respostaIcon">
+            </div>
+            <div class="info-item-text">
+              <strong>Resposta rápida</strong>
+              Todas as sugestões são lidas e discutidas nas reuniões semanais do Grêmio.
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-item-icon">
+              <img src="img/brilhos.png" class="impactoIcon">
+            </div>
+            <div class="info-item-text">
+              <strong>Impacto real</strong>
+              Vários projetos nasceram diretamente de sugestões dos estudantes.
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="form-box" id="formBox">
+            <div id="formContent">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nome">Nome</label>
+                  <input type="text" id="nome" placeholder="Seu nome (opcional)" />
+                </div>
+                <div class="form-group">
+                  <label for="turma">Turma</label>
+                  <input type="text" id="turma" placeholder="Ex: 305" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="sugestao">Sugestão</label>
+                <textarea id="sugestao"
+                  placeholder="Escreva sua sugestão, ideia ou crítica construtiva aqui..."></textarea>
+              </div>
+              <div class="checkbox-row">
+                <input type="checkbox" id="anonimo" />
+                <label for="anonimo">Enviar sugestão de forma anônima</label>
+              </div>
+              <button class="btn-send" onclick="enviarSugestao()">Enviar Sugestão ✦</button>
+            </div>
+            <div class="success-msg" id="successMsg">
+              <div class="success-icon">✅</div>
+              <h3>Sugestão enviada!</h3>
+              <p>Obrigado pela sua participação. Sua sugestão será lida e discutida na próxima reunião do Grêmio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="grid-bg">
+    <div class="footer-logo">Grêmio Estudantil</div>
+    <p class="footer-tagline">Participe. Sugira. Transforme.<br>A escola que você quer começa com a sua voz.</p>
+    <div class="social-links">
+      <a class="social-link" target="_blank" href="https://www.instagram.com/gremio.jg?igsh=MXZwNjhpMnlkcTFtdw%3D%3D&utm_source=qr" title="Instagram">
+        <img src="img/instagram.png" class="instaIcon" alt="Instagram">
+      </a>
+      <a class="social-link" target="_blank" href="https://wa.me/555196512547" title="whatsapp">
+        <img src="img/whatsapp.png" class="whatsIcon" alt="whatsapp">
+      </a>
+    </div>
+    <p class="footer-copy">© 2026 Grêmio Estudantil · Feito com 💛 pelos estudantes, para os estudantes</p>
+  </footer>
+</body>
+
+</html>
